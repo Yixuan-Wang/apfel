@@ -26,7 +26,7 @@ const site = {
   // Markdown (mdast) plugins contributed by this package.
   mdastPlugins: [languageReferenceDirectives],
   // Package stylesheets, applied after the engine defaults so they can override.
-  styles: ["./docs/site/styles/style.css", "./docs/site/styles/this.css"],
+  styles: ["./docs/site/styles/this.css"],
   // starlight-pydocs configuration. Omit to disable API reference generation.
   pydocs: {
     packages: [

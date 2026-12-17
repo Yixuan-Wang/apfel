@@ -1,9 +1,4 @@
 @layer this {
-  .sl-markdown-content h2 {
-    padding-bottom: 0.25em;
-    border-bottom: solid 2px var(--sl-color-accent);
-  }
-
   :root {
     --sl-color-accent-low: #f9d9d3;
     --sl-color-accent: #b82922;
